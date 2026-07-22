@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="../SRP.Application/SRP.Application.csproj" />
+    <Project Path="../SRP.Domain/SRP.Domain.csproj" />
+    <Project Path="../SRP.Infrastructure/SRP.Infrastructure.csproj" />
+    <Project Path="../SRP.Shared/SRP.Shared.csproj" />
+    <Project Path="../SRP.Tests/SRP.Tests.csproj" Id="1b0407b8-ea2b-471a-9bb3-c9c4b68197a7" />
+    <Project Path="SRP.Api.csproj" />
+  </Folder>
+</Solution>

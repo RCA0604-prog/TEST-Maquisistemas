@@ -1,0 +1,6 @@
+@SRP_HostAddress = http://localhost:7047
+
+GET {{SRP_HostAddress}}/swagger/
+Accept: application/json
+
+###

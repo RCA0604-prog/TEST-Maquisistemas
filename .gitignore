@@ -1,0 +1,114 @@
+# ============================================
+# ARCHIVOS COMPILADOS DE .NET
+# ============================================
+
+bin/
+obj/
+out/
+publish/
+*.dll
+*.exe
+*.pdb
+
+# ============================================
+# ARCHIVOS DE VISUAL STUDIO / VS CODE
+# ============================================
+
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ============================================
+# BASE DE DATOS SQLite
+# ============================================
+
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+App_Data/
+
+# ============================================
+# ARCHIVOS DE LOGS
+# ============================================
+
+logs/
+*.log
+*.log.*
+request-times.txt
+
+# ============================================
+# ARCHIVOS DE CONFIGURACIÓN LOCAL
+# ============================================
+
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+*.local.json
+secrets.json
+
+# ============================================
+# ARCHIVOS DE PRUEBAS
+# ============================================
+
+TestResults/
+*.coverage
+*.coveragexml
+*.trx
+coverage/
+
+# ============================================
+# ARCHIVOS DE DEPENDENCIAS
+# ============================================
+
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+
+# ============================================
+# CARPETAS DE SISTEMA
+# ============================================
+
+Thumbs.db
+.DS_Store
+__MACOSX
+
+# ============================================
+# ARCHIVOS DE RESPALDO
+# ============================================
+
+*.bak
+*.tmp
+*.temp
+*~
+
+# ============================================
+# ARCHIVOS DE CERTIFICADOS (si usas HTTPS local)
+# ============================================
+
+*.pfx
+*.p12
+*.crt
+*.key
+
+# ============================================
+# CARPETAS DE ARCHIVOS COMPRIMIDOS
+# ============================================
+
+*.zip
+*.rar
+*.7z
+
+# ============================================
+# ARCHIVOS DE RESHARPER / RIDER
+# ============================================
+
+_ReSharperCache/
+*.resharper
+*.DotSettings
+*.DotSettings.user
