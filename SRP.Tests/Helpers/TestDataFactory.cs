@@ -84,7 +84,7 @@ namespace SRP.Tests.Helpers
         {
             return new UpdateProductCommand()
             {
-                ProductId = 999,  // ❌ ID que no existe
+                ProductId = 999,
                 Name = "Producto de prueba",
                 Stock = 50,
                 Price = 85.50m,

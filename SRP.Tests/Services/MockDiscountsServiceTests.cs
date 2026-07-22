@@ -75,7 +75,6 @@ namespace SRP.Tests.Services
         [InlineData(HttpStatusCode.OK, "[]", 999, "Cuando el producto no existe")]
         public async Task GetDiscountAsync_ShouldReturnZero_WhenErrorOccurs(HttpStatusCode statusCode,string responseContent,int productId,string scenario)
         {
-            // Arrange
             var mockResponse = new HttpResponseMessage
             {
                 StatusCode = statusCode,
